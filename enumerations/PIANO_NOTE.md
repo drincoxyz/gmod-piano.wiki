@@ -1,5 +1,3 @@
-# PIANO_NOTE
-
 The `PIANO_NOTE` enumerations are used to define constant values related to the notes on a piano.
 
 ## Values

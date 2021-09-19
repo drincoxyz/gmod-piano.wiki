@@ -1,5 +1,3 @@
-# PIANO_OCTAVE
-
 The `PIANO_OCTAVE` enumerations are used to define constant values related to the octaves on a piano.
 
 ## Values
