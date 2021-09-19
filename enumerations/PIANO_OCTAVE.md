@@ -1,7 +1,5 @@
 The `PIANO_OCTAVE` enumerations are used to define constant values related to the octaves on a piano.
 
-## Values
-
 | Enumeration                      | Value | Description                                      |
 |----------------------------------|-------|--------------------------------------------------|
 | PIANO_OCTAVE_COMPLETE_FIRST      | 1     | The lowest complete octave on a piano.           |
