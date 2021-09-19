@@ -1,4 +1,4 @@
-The `piano` module provides functions for processing piano related information.
+The `piano` module is used to process piano related information.
 
 ## piano.IsNoteNatural
 
@@ -35,8 +35,8 @@ The note.
 
 ### Returns
 
-1. [vararg](https://wiki.facepunch.com/gmod/number)  
-The letter used to describe the whole tone of the note. A note may have more than one letter associated with it, as is the case with accidental notes, in which case more than one letter will be returned.
+1. [vararg](https://wiki.facepunch.com/gmod/vararg)  
+The letter used to describe the note. A note may have more than one letter associated with it, as is the case with accidental notes, in which case more than one letter will be returned.
 
 ## piano.GetNoteSymbol
 
@@ -56,8 +56,8 @@ Whether to return the UTF-8 version of the symbol or the ASCII one.
 
 ### Returns
 
-1. [vararg](https://wiki.facepunch.com/gmod/number)  
-The symbol used to describe the whole tone of the note. A note may have more than one symbol associated with it, as is the case with accidental notes, in which case more than one symbol will be returned.
+1. [vararg](https://wiki.facepunch.com/gmod/vararg)  
+The symbol used to describe the note. A note may have more than one symbol associated with it, as is the case with accidental notes, in which case more than one symbol will be returned.
 
 ## piano.GetNoteOctave
 
