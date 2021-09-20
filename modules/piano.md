@@ -52,7 +52,7 @@ Returns the symbol used to describe the note.
 The note.
 2. [boolean](https://wiki.facepunch.com/gmod/boolean) utf8  
 Whether to return the UTF-8 version of the symbol or the ASCII one.  
-> **NOTE**: Natural notes do not have an ASCII symbol representation, and instead an empty string is returned.
+**NOTE**: Natural notes do not have an ASCII symbol representation, and instead an empty string is returned.
 
 ### Returns
 
@@ -91,6 +91,7 @@ Returns the name of a note, which is the concatenation of its letter, symbol and
 The note.
 2. [boolean](https://wiki.facepunch.com/gmod/boolean) utf8  
 Whether to concatenate the UTF-8 version of the symbol or the ASCII one.
+**NOTE**: Natural notes do not have an ASCII symbol representation, and instead an empty string is returned.
 
 ### Returns
 
