@@ -90,7 +90,7 @@ Returns the name of a note, which is the concatenation of its letter, symbol and
 1. [number](https://wiki.facepunch.com/gmod/number) note  
 The note.
 2. [boolean](https://wiki.facepunch.com/gmod/boolean) utf8  
-Whether to concatenate the UTF-8 version of the symbol or the ASCII one.
+Whether to concatenate the UTF-8 version of the symbol or the ASCII one.  
 **NOTE**: Natural notes do not have an ASCII symbol representation, and instead an empty string is returned.
 
 ### Returns
