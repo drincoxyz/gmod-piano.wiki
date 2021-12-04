@@ -1,6 +1,6 @@
 The `PIANO_OCTAVE` enumerations are used to define constant values related to the octaves on a piano.
 
-| Enumeration                 | Value | Description                             |
+| Name                        | Value | Description                             |
 | :-------------------------- | :---- | :-------------------------------------- |
 | PIANO_OCTAVE_NOTE_COUNT     | 12    | The total number of notes in an octave. |
 | PIANO_OCTAVE_COMPLETE_MIN   | 1     | The lowest complete octave.             |
