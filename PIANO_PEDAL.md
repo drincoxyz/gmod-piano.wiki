@@ -1,4 +1,4 @@
-The `PIANO_PEDAL` enumerations are used to define constant values related to the notes on a piano.
+The `PIANO_PEDAL` enumerations are used to define constant values related to the pedals on a piano.
 
 | Name                  | Value | Description             |
 | :-------------------- | :---- | :---------------------- |
