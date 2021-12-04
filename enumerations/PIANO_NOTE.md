@@ -5,4 +5,4 @@ Name              | Value | Description
 PIANO_NOTE_MIN    | 0     | Lowest note
 PIANO_NOTE_MAX    | 87    | Highest note
 PIANO_NOTE_COUNT  | 88    | Total number of notes
-PIANO_NOTE_OFFSET | 9     | Internal `PIANO_NOTE_MIN` offset
+PIANO_NOTE_OFFSET | 9     | Internal note offset
