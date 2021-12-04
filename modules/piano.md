@@ -8,8 +8,6 @@ The `piano` module is used to process piano related information.
 
 Returns whether a note is natural or accidental.
 
-A note is considered natural if it is part of the diatonic scale of C major. In other words, every white key is considered natural, while every black key is considered accidental.
-
 ### Arguments
 
 1. [number](https://wiki.facepunch.com/gmod/number) note  
