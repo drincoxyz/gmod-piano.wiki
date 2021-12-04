@@ -1,4 +1,4 @@
-The `PIANO_OCTAVE` enumerations are used to define constant values related to the octaves on a piano.
+The `PIANO_OCTAVE` enumerations are used to describe piano octaves.
 
 Name               | Value | Description
 :------------------| :---- | :----------
