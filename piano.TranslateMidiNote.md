@@ -1,4 +1,4 @@
-> [number](https://wiki.facepunch.com/gmod/number) piano.TranslateMidiNote( [number](https://wiki.facepunch.com/gmod/number) note, [boolean](https://wiki.facepunch.com/gmod/boolean) reverse = false)
+> [number](https://wiki.facepunch.com/gmod/number) piano.TranslateMidiNote( [number](https://wiki.facepunch.com/gmod/number) note, [boolean](https://wiki.facepunch.com/gmod/boolean) reverse = false )
 
 ## Description
 
