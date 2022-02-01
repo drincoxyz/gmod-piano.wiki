@@ -2,7 +2,7 @@
 
 ## Description
 
-Returns the frequency of a note in hertz (Hz) for a specific concert pitch.
+Returns the frequency of a note in hertz (Hz).
 
 ## Arguments
 
