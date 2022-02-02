@@ -1,4 +1,8 @@
+## Description
+
 Enumerations used to describe the octaves on a piano.
+
+## Values
 
 Name               | Value | Description
 :------------------| :---- | :----------
