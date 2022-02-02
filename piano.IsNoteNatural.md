@@ -1,4 +1,4 @@
-> [boolean](https://wiki.facepunch.com/gmod/boolean) piano.IsNoteNatural( [number](https://wiki.facepunch.com/gmod/number) note )
+[boolean](https://wiki.facepunch.com/gmod/boolean) piano.IsNoteNatural( [number](https://wiki.facepunch.com/gmod/number) note )
 
 ## Description
 
