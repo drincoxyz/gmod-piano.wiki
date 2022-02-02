@@ -1,4 +1,4 @@
-The `PIANO_OCTAVE` enumerations are used to describe the octaves on a piano.
+Enumerations used to describe the octaves on a piano.
 
 Name               | Value | Description
 :------------------| :---- | :----------
