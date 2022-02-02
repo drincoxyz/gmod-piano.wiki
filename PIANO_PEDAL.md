@@ -1,4 +1,4 @@
-The `PIANO_PEDAL` enumerations are used to describe the pedals on a piano.
+Enumerations used to describe the pedals on a piano.
 
 Name                  | Value | Description
 :-------------------- | :---- | :----------
