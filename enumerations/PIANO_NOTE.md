@@ -1,4 +1,4 @@
-The `PIANO_NOTE` enumerations are used to describe the notes on a piano.
+Enumerations used to describe the notes on a piano.
 
 Name              | Value | Description
 :---------------- | :---- | :----------
