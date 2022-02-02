@@ -1,4 +1,4 @@
-> [number](https://wiki.facepunch.com/gmod/number) piano.GetNoteFrequency( [number](https://wiki.facepunch.com/gmod/number) note, [number](https://wiki.facepunch.com/gmod/number) pitch = 440 )
+[number](https://wiki.facepunch.com/gmod/number) piano.GetNoteFrequency( [number](https://wiki.facepunch.com/gmod/number) note, [number](https://wiki.facepunch.com/gmod/number) pitch = 440 )
 
 ## Description
 
