@@ -1,4 +1,8 @@
+## Description
+
 Enumerations used to describe the notes on a piano.
+
+## Values
 
 Name              | Value | Description
 :---------------- | :---- | :----------
