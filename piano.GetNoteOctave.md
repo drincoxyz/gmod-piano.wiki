@@ -1,4 +1,4 @@
-> [number](https://wiki.facepunch.com/gmod/number) piano.GetNoteOctave( [number](https://wiki.facepunch.com/gmod/number) note )
+[number](https://wiki.facepunch.com/gmod/number) piano.GetNoteOctave( [number](https://wiki.facepunch.com/gmod/number) note )
 
 ## Description
 
