@@ -1,4 +1,8 @@
+## Description
+
 Enumerations used to describe the pedals on a piano.
+
+## Values
 
 Name                  | Value | Description
 :-------------------- | :---- | :----------
