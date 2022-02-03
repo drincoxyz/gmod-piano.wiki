@@ -4,7 +4,7 @@
 
 ## Description
 
-Translates a note from/to a MIDI note to/from a piano note.
+Translates a note from / to a MIDI note to / from a piano note.
 
 ## Arguments
 
