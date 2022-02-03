@@ -1,6 +1,6 @@
 [![server](https://via.placeholder.com/14/03a9f4/000000?text=+)](https://wiki.facepunch.com/gmod/States)
 [![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States)
-[table](https://wiki.facepunch.com/gmod/table) Piano:GetReleasedNotes()
+[table](https://wiki.facepunch.com/gmod/table) [Piano](Piano):GetReleasedNotes()
 
 ## Description
 
