@@ -1,5 +1,5 @@
-![server](https://via.placeholder.com/14/03a9f4/000000?text=+)
-![client](https://via.placeholder.com/14/dea909/000000?text=+)
+[![server](https://via.placeholder.com/14/03a9f4/000000?text=+)](https://wiki.facepunch.com/gmod/States)
+[![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States)
 [boolean](https://wiki.facepunch.com/gmod/boolean) piano.IsNoteNatural( [number](https://wiki.facepunch.com/gmod/number) note )
 
 ## Description
