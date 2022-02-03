@@ -1,6 +1,6 @@
 [![server](https://via.placeholder.com/14/03a9f4/000000?text=+)](https://wiki.facepunch.com/gmod/States)
 [![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States)
-[boolean](https://wiki.facepunch.com/gmod/boolean) Piano:IsPedalPressed( [number](https://wiki.facepunch.com/gmod/number) pedal )
+[boolean](https://wiki.facepunch.com/gmod/boolean) [Piano](Piano):IsPedalPressed( [number](https://wiki.facepunch.com/gmod/number) pedal )
 
 ## Description
 
