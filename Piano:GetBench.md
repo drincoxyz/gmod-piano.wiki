@@ -1,6 +1,6 @@
 [![server](https://via.placeholder.com/14/03a9f4/000000?text=+)](https://wiki.facepunch.com/gmod/States)
 [![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States)
-[Vehicle](https://wiki.facepunch.com/gmod/Vehicle) Piano:GetBench()
+[Vehicle](https://wiki.facepunch.com/gmod/Vehicle) [Piano](Piano):GetBench()
 
 ## Description
 
