@@ -1,4 +1,4 @@
-[![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States)
+[![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States#client)
 [PIANO](PIANO):OnMidiInputMessage( [number](https://wiki.facepunch.com/gmod/number) message, [vararg](https://wiki.facepunch.com/gmod/vararg) data )
 
 ## Description
