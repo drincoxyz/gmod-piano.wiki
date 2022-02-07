@@ -1,4 +1,4 @@
-![realm](https://via.placeholder.com/14/dea909/000000?text=+)
+[![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States#client)
 [boolean](https://wiki.facepunch.com/gmod/boolean) piano.IsMidiInputEnabled()
 
 ## Description
