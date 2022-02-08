@@ -6,8 +6,6 @@
 
 Returns whether a note on the piano should be pressed from [Piano](Piano):[PressNote](./Piano:PressNote) being called.
 
-By default, a piano can press a note if it's between `PIANO_NOTE_MIN` and `PIANO_NOTE_MAX`, isn't already being pressed, and if [GM](https://wiki.facepunch.com/gmod/GM):[ShouldPianoPressNote](./GM:ShouldPianoPressNote) and its hooks do not return `false`.
-
 ## Arguments
 
 1. [number](https://wiki.facepunch.com/gmod/number) note  
