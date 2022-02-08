@@ -9,4 +9,4 @@ Returns the lowest unoccupied piano index.
 ## Returns
 
 1. [number](https://wiki.facepunch.com/gmod/number)  
-Lowest unoccupied piano index.
+Lowest unoccupied piano index, `-1` if all indices are currently occupied.
