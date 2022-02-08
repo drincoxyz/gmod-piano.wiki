@@ -17,4 +17,4 @@ The pressure to apply to the note.
 ## Returns
 
 1. [boolean](https://wiki.facepunch.com/gmod/boolean)  
-`true` to allow the piano to press the note and call [PIANO](PIANO):[OnNotePressed](./PIANO:OnNotePressed) as a result, `false` otherwise.  
+`true` to press the note, `false` otherwise.  
