@@ -6,7 +6,8 @@ Enumerations used to describe the notes on a piano.
 
 Name              | Value | Description
 :---------------- | :---- | :----------
-PIANO_NOTE_MIN    | 0     | Lowest note
-PIANO_NOTE_MAX    | 87    | Highest note
-PIANO_NOTE_COUNT  | 88    | Total number of notes
-PIANO_NOTE_OFFSET | 9     | Internal note offset
+PIANO_NOTE_FIRST  | 0     | First / lowest note on a piano.
+PIANO_NOTE_LAST   | 87    | Last / highest note on a piano.
+PIANO_NOTE_COUNT  | 88    | Total number of notes on a piano.
+PIANO_NOTE_BITS   | 7     | Minimum number of bits to send a note as an unsigned integer over the network.
+PIANO_NOTE_OFFSET | 9     | Number of notes from the first note in [PIANO_OCTAVE_FIRST](PIANO_OCTAVE) to offset `PIANO_NOTE_FIRST`.
