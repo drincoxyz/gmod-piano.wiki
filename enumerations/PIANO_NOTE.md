@@ -6,6 +6,6 @@ Enumerations used to describe the notes on a piano.
 
 Name              | Value | Description
 :---------------- | :---- | :----------
-PIANO_NOTE_FIRST  | 0     | Lowest possible note on a piano.
-PIANO_NOTE_LAST   | 87    | Highest possible note on a piano.
-PIANO_NOTE_COUNT  | 88    | Total number of possible notes on a piano.
+PIANO_NOTE_FIRST  | 0     | Lowest note on a piano.
+PIANO_NOTE_LAST   | 87    | Highest note on a piano.
+PIANO_NOTE_COUNT  | 88    | Total number of notes on a piano.
