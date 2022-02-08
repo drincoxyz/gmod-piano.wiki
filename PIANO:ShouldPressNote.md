@@ -4,7 +4,7 @@
 
 ## Description
 
-Returns whether a note on the piano should be pressed from [Piano](Piano):[PressNote](./Piano:PressNote) being called.
+Returns whether a note on the piano should be pressed.
 
 ## Arguments
 
