@@ -1,6 +1,6 @@
 ## Description
 
-Enumerations used to describe piano messages.
+Enumerations used to describe piano network messages.
 
 ## Values
 
