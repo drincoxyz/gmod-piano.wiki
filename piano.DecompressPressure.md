@@ -4,7 +4,7 @@
 
 ## Description
 
-Decompresses a pressure value from a 6-bit unsigned integer to a floating-point number.
+Decompresses a pressure value from a 6-bit unsigned integer into a floating-point number.
 
 ## Arguments
 
