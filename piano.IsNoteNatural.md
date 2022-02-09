@@ -1,6 +1,6 @@
 [![server](https://via.placeholder.com/14/03a9f4/000000?text=+)](https://wiki.facepunch.com/gmod/States#server)
 [![client](https://via.placeholder.com/14/dea909/000000?text=+)](https://wiki.facepunch.com/gmod/States#client)
-[boolean](https://wiki.facepunch.com/gmod/boolean) piano.IsNoteNatural( [number](https://wiki.facepunch.com/gmod/number) note )
+[boolean](https://wiki.facepunch.com/gmod/boolean) [piano](piano).IsNoteNatural( [number](https://wiki.facepunch.com/gmod/number) note )
 
 ## Description
 
