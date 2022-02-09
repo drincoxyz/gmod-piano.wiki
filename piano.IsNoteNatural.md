@@ -4,7 +4,7 @@
 
 ## Description
 
-Returns whether a note is natural or accidental.
+Returns whether a note is natural.
 
 ## Arguments
 
