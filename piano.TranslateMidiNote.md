@@ -7,7 +7,7 @@
 Translates a MIDI note into a piano note.
 
 > **NOTE**  
-This function references an external `MIDI_NOTE_A0` enumeration to determine the transposition from a MIDI note to a piano note, which is *not* defined in this project. Instead, this enumeration is defined in the [gmod-midi](https://github.com/drincoxyz/gmod-midi) project. The `piano` module will automatically load the `midi` module if it is available, thus defining the `MIDI_NOTE_A0` enumeration.
+This function references an external `MIDI_NOTE_A0` enumeration to determine the transposition from a MIDI note to a piano note, which is *not* defined in this project. Instead, this enumeration is defined in the [gmod-midi](https://github.com/drincoxyz/gmod-midi) project. The `piano` module will automatically load the `midi` module if it is available, thus defining the `MIDI_NOTE_A0` enumeration. Because of this, it is advised to only use this function in situations where it is known that the `midi` module has been loaded.
 
 ## Arguments
 
