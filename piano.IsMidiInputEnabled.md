@@ -7,7 +7,7 @@
 Returns whether MIDI input is enabled through the `piano_midi_input_enable` console variable.
 
 > **NOTE**  
-This doesn't provide MIDI input capability, it's simply a preference option. For MIDI input / output capabilities, visit the [gmod-midi](https://github.com/drincoxyz/gmod-midi) project.
+This doesn't provide MIDI input capability, it's simply a toggle option. For MIDI input / output capabilities, visit the [gmod-midi](https://github.com/drincoxyz/gmod-midi) project.
 
 ## Returns
 
