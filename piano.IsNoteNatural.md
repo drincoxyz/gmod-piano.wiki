@@ -14,4 +14,4 @@ The note.
 ## Returns
 
 1. [boolean](https://wiki.facepunch.com/gmod/boolean)  
-`true` if the note is natural, `false` if accidental.
+`true` if the note is natural, `false` otherwise.
