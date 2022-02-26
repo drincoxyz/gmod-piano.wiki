@@ -14,4 +14,4 @@ The note number.
 ## Returns
 
 1. [vararg](https://wiki.facepunch.com/gmod/vararg)  
-The corresponding [PIANO_NOTE](PIANO_NOTE) enumeration as a string. Some notes (i.e. accidental notes) have multiple names, in which case each name is returned as variable arguments. Invalid notes will always return "PIANO_NOTE_INVALID", the enumeration of which corresponds to `-1`, representing any invalid note.
+The corresponding [PIANO_NOTE](PIANO_NOTE) enumeration as a string. Some notes (i.e. accidental notes) have multiple names, in which case each name is returned as variable arguments. Returns "PIANO_NOTE_INVALID" for invalid notes.
