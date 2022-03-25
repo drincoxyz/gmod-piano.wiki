@@ -14,4 +14,4 @@ The note number.
 ## Returns
 
 1. [number](https://wiki.facepunch.com/gmod/number)  
-The note frequency. Returns `-1` for invalid notes.
+The note frequency. Returns `-1` if the note is invalid.
